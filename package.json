@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview"
+    "build": "tsc && vite build --base /gh-pages-test",
+    "preview": "vite preview --base /gh-pages-test"
   },
   "devDependencies": {
     "typescript": "~5.9.3",
